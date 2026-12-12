@@ -1,0 +1,114 @@
+{
+  "config": {
+    "flow_title": "PoolLab ({name})",
+    "step": {
+      "user": {
+        "title": "PoolLab-apparaat kiezen",
+        "description": "Kies de PoolLab 1.0 watertester om via Bluetooth mee te verbinden.",
+        "data": {
+          "address": "Apparaat"
+        }
+      },
+      "confirm": {
+        "title": "PoolLab instellen",
+        "description": "Wil je {name} instellen?"
+      }
+    },
+    "abort": {
+      "no_devices_found": "Geen PoolLab in de buurt gevonden. Zet het apparaat aan en zorg dat het binnen bereik is van een Bluetooth-adapter of ESPHome Bluetooth-proxy. Let op: de PoolLab schakelt zichzelf na ongeveer 5 minuten uit.",
+      "not_supported": "Dit Bluetooth-apparaat is geen ondersteunde PoolLab.",
+      "already_configured": "Dit apparaat is al geconfigureerd."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery": {
+        "name": "Batterij"
+      },
+      "last_measurement": {
+        "name": "Laatste meting"
+      },
+      "signal_strength": {
+        "name": "Signaalsterkte"
+      },
+      "via_proxy": {
+        "name": "Via proxy"
+      },
+      "stored_results": {
+        "name": "Opgeslagen metingen"
+      },
+      "clock_drift": {
+        "name": "Klokafwijking"
+      },
+      "lcd_contrast": {
+        "name": "LCD-contrast"
+      },
+      "combined_chlorine": {
+        "name": "Gebonden chloor"
+      }
+    },
+    "binary_sensor": {
+      "reachable": {
+        "name": "Bereikbaar"
+      },
+      "shock_needed": {
+        "name": "Shockbehandeling nodig"
+      }
+    },
+    "button": {
+      "fetch_now": {
+        "name": "Nu ophalen"
+      },
+      "set_clock": {
+        "name": "Klok gelijkzetten"
+      },
+      "sleep": {
+        "name": "Slaapstand"
+      },
+      "restart": {
+        "name": "Herstarten"
+      },
+      "contrast_up": {
+        "name": "Contrast omhoog"
+      },
+      "contrast_down": {
+        "name": "Contrast omlaag"
+      },
+      "erase_memory": {
+        "name": "Geheugen wissen"
+      }
+    },
+    "select": {
+      "unit_mode": {
+        "name": "Eenheid"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Streefwaarden",
+        "description": "Stel per parameter je streefbereik in. Deze bepalen de attributen ideal_low, ideal_high en ideal_range_status, en het shockadvies. De standaardwaarden zijn gangbare richtwaarden voor een privé-buitenbad met chloor — pas ze aan op je eigen water.",
+        "data": {
+          "free_chlorine_min": "Vrij chloor — min",
+          "free_chlorine_max": "Vrij chloor — max",
+          "total_chlorine_min": "Totaal chloor — min",
+          "total_chlorine_max": "Totaal chloor — max",
+          "bromine_min": "Broom — min",
+          "bromine_max": "Broom — max",
+          "ph_min": "pH — min",
+          "ph_max": "pH — max",
+          "alkalinity_min": "Totale alkaliniteit — min",
+          "alkalinity_max": "Totale alkaliniteit — max",
+          "cyanuric_acid_min": "Cyanuurzuur (stabilisator) — min",
+          "cyanuric_acid_max": "Cyanuurzuur (stabilisator) — max",
+          "hardness_min": "Totale hardheid — min",
+          "hardness_max": "Totale hardheid — max"
+        }
+      }
+    },
+    "error": {
+      "min_not_below_max": "Het minimum moet lager zijn dan het maximum."
+    }
+  }
+}
