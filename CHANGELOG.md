@@ -6,6 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Up 
 2.4.2-mh.1, versions carried an `-mh.N` suffix for fork releases; from 2.4.3 on they are
 plain version numbers.
 
+## [Unreleased]
+
+### Changed
+- **The README and this changelog link to mf76130's original repository again**, with the note
+  at the top of the README that this is a fork of its version 0.4.1.
+
 ## [2.4.4] - 2026-12-02
 
 No changes to how the integration works.
@@ -281,8 +287,9 @@ read takes 1.4–2.8 seconds over an ESPHome Bluetooth proxy.
 
 ## [0.5.0-mh.1] - 2026-08-01
 
-First release of this fork, split from mf76130's version 0.4.1, which was explicitly untested
-on hardware.
+First release of this fork, split from
+[mf76130/ha-poollab-local](https://github.com/mf76130/ha-poollab-local) v0.4.1, which was
+explicitly untested on hardware.
 
 ### Fixed
 - **pH sensors logged a warning on every start.** They combined `device_class: ph` with

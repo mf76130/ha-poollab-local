@@ -13,6 +13,11 @@ Reads the **PoolLab 1.0** water tester by Water-i.d. directly over Bluetooth LE 
 exposes every measured parameter as a sensor in Home Assistant. No cloud, no account,
 no app that has to sync first.
 
+> [!NOTE]
+> Fork of [mf76130/ha-poollab-local](https://github.com/mf76130/ha-poollab-local) v0.4.1,
+> with bug fixes, measurement timestamps, clock synchronisation, offline parser tests and
+> full device control. See [CHANGELOG.md](CHANGELOG.md) for everything that changed.
+
 ---
 
 ## Why local?
@@ -372,7 +377,8 @@ without Home Assistant.
 ## License and credits
 
 Released under the [MIT License](LICENSE). Version 0.4.1, the starting point of this
-integration, was written by mf76130, who agreed to this license. Thanks to mf76130 for that
+integration, was written by [mf76130](https://github.com/mf76130/ha-poollab-local), who agreed
+to this license. Thanks to mf76130 for that
 work, and to
 [kenavn](https://github.com/kenavn/esphome-poollab) for a readable transcription of the
 protocol documentation.
